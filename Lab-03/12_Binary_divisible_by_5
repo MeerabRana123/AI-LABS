@@ -1,0 +1,13 @@
+#Q12 — Binary Numbers Divisible by 5
+
+numbers = input("Enter binary numbers: ").split(",")
+
+result = []
+
+for num in numbers:
+    decimal = int(num, 2) # the 2 tells python that this number is in base 2 (binary). It converts the binary number to decimal.
+
+    if decimal % 5 == 0:
+        result.append(num)
+
+print(",".join(result)) 
